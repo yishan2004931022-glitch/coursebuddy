@@ -3,4 +3,4 @@ Werkzeug==3.1.9
 Authlib==1.9.10
 requests==2.34.2
 pypdf==7.1.1
-python-dotenv==1.2.4
+python-dotenv==1.2.5
